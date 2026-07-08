@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AbsoluteLayout2003634.Ejercicio"
+             Title="Ejercicio Layout">
+
+    <AbsoluteLayout HorizontalOptions="FillAndExpand" VerticalOptions="FillAndExpand">
+
+        <!-- 1. Imagen -->
+        <Image Source="https://raw.githubusercontent.com/dotnet/maui/main/Assets/maui_splat.png"
+               AbsoluteLayout.LayoutBounds="0.5, 0.15, 0.4, 0.2"
+               AbsoluteLayout.LayoutFlags="All" />
+
+        <!-- 2. Label -->
+        <Label Text="Página de Ejercicio"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalTextAlignment="Center"
+               AbsoluteLayout.LayoutBounds="0.5, 0.42, 0.8, 0.08"
+               AbsoluteLayout.LayoutFlags="All" />
+
+        <!-- 3. Botón 1 -->
+        <Button Text="Botón Uno"
+                AbsoluteLayout.LayoutBounds="0.5, 0.58, 0.6, 0.07"
+                AbsoluteLayout.LayoutFlags="All" />
+
+        <!-- 4. Botón 2 -->
+        <Button Text="Botón Dos"
+                AbsoluteLayout.LayoutBounds="0.5, 0.70, 0.6, 0.07"
+                AbsoluteLayout.LayoutFlags="All" />
+
+        <!-- 5. Botón 3 -->
+        <Button Text="Botón Tres"
+                AbsoluteLayout.LayoutBounds="0.5, 0.82, 0.6, 0.07"
+                AbsoluteLayout.LayoutFlags="All" />
+
+    </AbsoluteLayout>
+</ContentPage>
